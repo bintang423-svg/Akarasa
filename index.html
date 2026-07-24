@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>AKARASA | Handmade Wall Art Indonesia</title>
+<title>AKARASA | Premium Handmade Wall Art</title>
 
 <style>
 *{
@@ -17,33 +17,43 @@ body{
     font-family:Arial,Helvetica,sans-serif;
     background:#f8f5ef;
     color:#333;
+    line-height:1.6;
 }
 
 header{
-    background:#ffffff;
-    padding:20px;
+    background:#fff;
+    padding:20px 8%;
     display:flex;
     justify-content:space-between;
     align-items:center;
-    box-shadow:0 2px 10px rgba(0,0,0,.1);
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
 }
 
 .logo{
     font-size:32px;
     font-weight:bold;
     color:#8a6a2f;
+    letter-spacing:2px;
 }
 
 nav a{
-    margin-left:20px;
+    margin-left:25px;
     text-decoration:none;
     color:#333;
     font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#8a6a2f;
 }
 
 .hero{
     text-align:center;
-    padding:40px;
+    padding:60px 20px;
 }
 
 .hero img{
@@ -54,30 +64,43 @@ nav a{
 }
 
 .hero h1{
-    margin-top:30px;
-    font-size:42px;
+    margin-top:35px;
+    font-size:48px;
+    color:#222;
 }
 
 .hero p{
-    margin-top:15px;
+    max-width:750px;
+    margin:20px auto;
     font-size:20px;
     color:#666;
 }
 
 .btn{
     display:inline-block;
-    margin-top:30px;
+    margin-top:20px;
     background:#8a6a2f;
-    color:white;
+    color:#fff;
     padding:15px 35px;
     border-radius:40px;
     text-decoration:none;
     font-size:18px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#6d5123;
+    transform:scale(1.05);
 }
 
 .section{
-    padding:70px 20px;
+    padding:80px 20px;
     text-align:center;
+}
+
+.section h2{
+    font-size:36px;
+    margin-bottom:20px;
 }
 
 .cards{
@@ -89,11 +112,17 @@ nav a{
 }
 
 .card{
-    width:300px;
-    background:white;
+    width:320px;
+    background:#fff;
     border-radius:15px;
     overflow:hidden;
     box-shadow:0 5px 20px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
 }
 
 .card img{
@@ -101,18 +130,53 @@ nav a{
 }
 
 .card h3{
-    padding:15px;
+    padding:20px 15px 10px;
 }
 
 .card p{
-    padding:0 15px 20px;
+    padding:0 15px 25px;
+    color:#666;
 }
 
 footer{
     background:#222;
-    color:white;
+    color:#fff;
     text-align:center;
-    padding:25px;
+    padding:30px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    margin:0 10px;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.cards{
+    flex-direction:column;
+    align-items:center;
+}
+
+.card{
+    width:90%;
+}
+
 }
 </style>
 
@@ -128,69 +192,67 @@ AKARASA
 
 <nav>
 <a href="#">Home</a>
-<a href="#">Koleksi</a>
-<a href="#">Tentang</a>
-<a href="#">Kontak</a>
+<a href="#">Collection</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
 </nav>
 
 </header>
 
 <section class="hero">
 
-<img src="images/1784183659809_013452.jpg" alt="Akarasa Handmade Wall Art">
+<img src="images/1784183659809_013452.jpg" alt="AKARASA Handmade Wall Art">
 
-<h1>Handmade Wall Art Premium</h1>
+<h1>Premium Handmade Wall Art</h1>
 
 <p>
-Dekorasi dinding handmade yang menghadirkan
-kehangatan dan keindahan alam ke dalam rumah Anda.
+Bring warmth, elegance, and natural beauty into your home with our handcrafted wall art. Every piece is carefully created by skilled Indonesian artisans using premium-quality materials to ensure timeless beauty and exceptional craftsmanship.
 </p>
 
-<a class="btn"
-href="https://wa.me/6282111533678">
-Pesan Sekarang
+<a class="btn" href="https://wa.me/6282111533678?text=Hello%20AKARASA,%20I'm%20interested%20in%20your%20handmade%20wall%20art.">
+Order Now
 </a>
 
 </section>
 
 <section class="section">
 
-<h2>Mengapa Memilih AKARASA?</h2>
+<h2>Why Choose AKARASA?</h2>
 
 <div class="cards">
 
 <div class="card">
 
-<img src="images/1784183659809_013452.jpg">
+<img src="images/1784183659809_013452.jpg" alt="100% Handmade">
 
 <h3>100% Handmade</h3>
 
 <p>
-Setiap karya dibuat dengan penuh ketelitian oleh pengrajin lokal.
+Every artwork is handcrafted with passion and precision by experienced local artisans, making each piece truly unique.
 </p>
 
 </div>
 
 <div class="card">
 
-<img src="images/1784183659809_013452.jpg">
+<img src="images/1784183659809_013452.jpg" alt="Premium Quality">
 
 <h3>Premium Quality</h3>
 
 <p>
-Menggunakan bahan berkualitas agar awet dan elegan.
+Crafted from carefully selected high-quality materials to provide long-lasting beauty, durability, and elegance.
 </p>
 
 </div>
 
 <div class="card">
 
-<img src="images/1784183659809_013452.jpg">
+<img src="images/1784183659809_013452.jpg" alt="Perfect Gift">
 
-<h3>Cocok Untuk Hadiah</h3>
+<h3>Perfect Gift</h3>
 
 <p>
-Memberikan kesan mewah untuk rumah maupun hadiah spesial.
+An ideal gift for weddings, birthdays, housewarmings, anniversaries, or anyone who appreciates beautiful handmade décor.
 </p>
 
 </div>
@@ -201,10 +263,10 @@ Memberikan kesan mewah untuk rumah maupun hadiah spesial.
 
 <footer>
 
-© 2026 AKARASA Handmade Wall Art
+<p>© 2026 AKARASA. All Rights Reserved.</p>
+<p>Handcrafted with ❤️ in Indonesia</p>
 
 </footer>
 
 </body>
 </html>
-
